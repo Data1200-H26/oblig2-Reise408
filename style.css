@@ -71,3 +71,21 @@ margin: 0 auto ;
     border: 3px solid #4f7fe8; /*blå ramme rundt boksen*/
     border-radius: 8px;
 }
+/* Stil for sitat-seksjon */
+.quote {
+    background-color: #e5e7eb; /*Lys grå bakgrunn*/
+    padding: 60px 20px;
+}
+blockquote {
+    font-size: 24px;
+    font-style: italic;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);/* Myk skygge på teksten */
+    max-width: 800px;
+    margin :0 auto;
+}
+.author {
+    text-align: right;
+    font-weight: bold;
+    max-width: 800px;
+    margin:10px auto 0 auto;
+}
