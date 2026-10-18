@@ -24,16 +24,28 @@ text-align: center;
 }
 /* Punkt 5: Hero med Flexbox og bilde-boks */
 .hero{
+    padding: 50px 0;
+    align-items: center;
     display:flex;
     width:1000px;
     margin: 0 auto;
     gap:40px;
-    /* align-items:center; /*Sjekk gjerne ut denne også for å få elementene på linje vertikalt!  */
+}
+.btn {
+    background-color: #4f7fe8;
+    padding: 8px 20px;
+    border-radius: 8px;
 }
 .image{
     background-color: #9ca3af;/*En fin gråfarge til bilde-plassholderen */
     width:400px;
     height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo {
+    font-weight: bold;
 }
 main,footer {
 width: 1000px ;
