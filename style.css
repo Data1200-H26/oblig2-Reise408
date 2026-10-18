@@ -4,6 +4,42 @@ h1{
 }
 body{
 background-color: azure;
+                 margin: 0;
+                 font-family: Arial,sans-serif; /*Punkt 3 : Enkel skrifttype */
 }
 
-
+header {
+    background-color: #1f2937;
+    color:white;
+}
+    /*Punkt 1 :Gjør overskirften hvit (fjernden gamle h1-regelen eller skrivden om) */
+    header h1 {
+        color:white;
+}
+/*Punkt 2:Fiks lenkene i headeren*/
+header a {
+    color:white;
+    text-decoration: none;
+}
+/* Punkt 4: Midtstill logo og meny */
+.logo, nav {
+text-align: center;
+}
+/* Punkt 5: Hero med Flexbox og bilde-boks */
+.hero{
+    display:flex;
+    width:1000px;
+    margin: 0 auto;
+    /* align-items:center; /*Sjekk gjerne ut denne også for å få elementene på linje vertikalt!  */
+}
+.image{
+    background-color: #9ca3af;/*En fin gråfarge til bilde-plassholderen */
+    width:400px;
+    height: 200px;
+}
+h1 {color:black;
+}
+main,footer {
+    width:1000px;
+    margin:0 auto;
+}
