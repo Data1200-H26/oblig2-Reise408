@@ -1,9 +1,6 @@
 
-h1{
-    color :black;
-}
 body{
-background-color: azure;
+background-color: white;
                  margin: 0;
                  font-family: Arial,sans-serif; /*Punkt 3 : Enkel skrifttype */
 }
@@ -30,6 +27,7 @@ text-align: center;
     display:flex;
     width:1000px;
     margin: 0 auto;
+    gap:40px;
     /* align-items:center; /*Sjekk gjerne ut denne også for å få elementene på linje vertikalt!  */
 }
 .image{
@@ -37,9 +35,7 @@ text-align: center;
     width:400px;
     height: 200px;
 }
-h1 {color:black;
-}
 main,footer {
-    width:1000px;
-    margin:0 auto;
+width: 1000px ;
+margin: 0 auto ;
 }
