@@ -89,3 +89,28 @@ blockquote {
     max-width: 800px;
     margin:10px auto 0 auto;
 }
+.cta {
+    background-color:#4f7fe8;
+    color:white;
+    padding:40px 60px;
+    border-radius:8px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 80px auto;
+}
+.btn-outline {
+    background-color: transparent;
+    color:white;
+    border:2px solid white;
+    padding: 10px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+footer{
+    background-color: #1f2937;
+    color:white;
+    text-align: center;
+    padding:40px 0;
+}
